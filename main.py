@@ -33,7 +33,7 @@ def timer_decorator(func):
         start_time = time.time()
         res = func()
         end_time = time.time()
-        print(f"Час: {end_time - start_time} секунд")
+        print(f"Час : {end_time - start_time} секунд")
         return res
     return wrapper
 
@@ -52,7 +52,7 @@ def timer_decorator_range(func):
         start_time = time.time()
         res = func(start, end)
         end_time = time.time()
-        print(f"Час: {end_time - start_time} сек")
+        print(f"Час : {end_time - start_time} секунд")
         return res
     return wrapper
 
